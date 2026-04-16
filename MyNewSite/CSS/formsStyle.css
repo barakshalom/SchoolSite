@@ -1,0 +1,59 @@
+﻿body {
+}
+h1 {
+    font-family: 'Guttman Yad';
+    color: darkmagenta;
+}
+
+table {
+    direction: rtl;
+    border: medium dotted blue;
+    margin-bottom: 0px;
+}
+
+td {
+    font-size: xx-large;
+    font-family: 'Guttman Yad';
+    text-align: center;
+}
+
+input[type=submit], input[type=reset] {
+    font-family: 'Guttman Yad';
+    font-size: x-large;
+    background-color: bisque;
+    width: 100%;
+    height: 100%;
+    border-style: ridge;
+}
+
+input[type=text]:focus, input[type=password]:focus {
+    background-color: lightblue;
+    border: 3px solid;
+}
+
+input[type=text], input[type=password] {
+    font-size: large;
+    color: crimson;
+    border: ridge;
+}
+
+.errorMsgStyle {
+    font-size: xx-large;
+    background-color: aliceblue;
+}
+select{
+    font-size:x-large;
+    font-family:'Guttman Yad';
+    border:groove;
+    text-align:center;
+}
+option {
+    font-size: x-large;
+    font-family: 'Guttman Yad';
+}
+#prefix{
+    border:none;
+}
+#city{
+    width:100%;
+}

@@ -1,0 +1,33 @@
+﻿body {
+}
+a:link {
+    color:darkorchid;
+    text-decoration: none;
+    font-size: x-large;
+    font-family: 'Guttman Yad';
+    font-weight: bold;
+    border-radius: 15px;
+}
+a:hover {
+    color: blueviolet;
+    background-color: antiquewhite;
+    text-decoration: underline;
+}
+a:visited {
+    color: darkorchid;
+}
+div {
+    text-align: center;
+}
+p {
+    font-size: x-large;
+    text-align: center;
+    width: 85%;
+    margin: 0 auto;
+    font-family:'Guttman Yad';
+}
+h2 {
+    color: darkblue;
+    font-family:'Guttman Yad-Brush';
+    border-radius: 20px;
+}

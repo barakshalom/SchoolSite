@@ -1,0 +1,38 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site1.master.cs" Inherits="MyNewSite.Site1" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+    <title></title>
+    <link href="CSS/MyStyle.css" rel="stylesheet" />
+    <asp:ContentPlaceHolder ID="cphHead" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+    <form id="form1" runat="server">
+        <div>
+            <h1 style="font-family:'Guttman Yad'; color:blue">אתר הפינגווינים הרשמי</h1>
+       
+            <a href="/Forms/AdminPage.aspx">דף מנהל</a>&nbsp&nbsp&nbsp&nbsp&nbsp
+           
+            <a href="/Forms/Login.aspx">התחברות</a>&nbsp&nbsp&nbsp&nbsp&nbsp
+            <a href="/Info/penguins.aspx">פינגווינים</a>&nbsp&nbsp&nbsp&nbsp&nbsp
+            <a href="/Index.aspx">דף הבית</a>&nbsp&nbsp&nbsp&nbsp&nbsp
+            <a href="/Forms/Regist.aspx">הירשם</a>&nbsp&nbsp&nbsp&nbsp&nbsp
+            <a href="/Info/Guest.aspx">אורח</a>&nbsp&nbsp&nbsp&nbsp&nbsp
+            <a href="/LogOff.aspx">התנתק</a>&nbsp&nbsp&nbsp&nbsp&nbsp
+           
+            <hr />
+
+            <div>
+                <h2>hello <%=Session["firstName"] %> and wellcom
+                </h2>
+            </div>
+
+            <asp:ContentPlaceHolder ID="cphBody" runat="server">
+            </asp:ContentPlaceHolder>
+        </div>
+    </form>
+</body>
+</html>
